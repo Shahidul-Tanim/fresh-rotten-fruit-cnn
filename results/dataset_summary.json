@@ -1,0 +1,44 @@
+{
+  "usable_per_class": {
+    "fresh": 1593,
+    "rotten": 1600
+  },
+  "selected_per_class": 500,
+  "corrupted": 0,
+  "duplicates": 7,
+  "label_conflicts": 0,
+  "splits": {
+    "train": 700,
+    "val": 150,
+    "test": 150
+  },
+  "fruits": {
+    "fresh_apple": 63,
+    "fresh_banana": 63,
+    "fresh_grape": 63,
+    "fresh_guava": 63,
+    "fresh_jujube": 62,
+    "fresh_orange": 62,
+    "fresh_pomegranate": 62,
+    "fresh_strawberry": 62,
+    "rotten_apple": 63,
+    "rotten_banana": 63,
+    "rotten_grape": 63,
+    "rotten_guava": 63,
+    "rotten_jujube": 62,
+    "rotten_orange": 62,
+    "rotten_pomegranate": 62,
+    "rotten_strawberry": 62
+  },
+  "formats": {
+    ".jpg": 1000
+  },
+  "width_range": [
+    251,
+    4160
+  ],
+  "height_range": [
+    358,
+    4160
+  ]
+}

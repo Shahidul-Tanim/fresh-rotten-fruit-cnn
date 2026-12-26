@@ -1,0 +1,10 @@
+Test accuracy: 0.9133
+
+              precision    recall  f1-score   support
+
+       fresh     0.8875    0.9467    0.9161        75
+      rotten     0.9429    0.8800    0.9103        75
+
+    accuracy                         0.9133       150
+   macro avg     0.9152    0.9133    0.9132       150
+weighted avg     0.9152    0.9133    0.9132       150
